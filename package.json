@@ -1,0 +1,12 @@
+{
+  "name": "latamwar-open-game-systems",
+  "version": "1.0.0",
+  "description": "Bilingual educational examples for reward claims, cloud saves, and idempotent wallet credits.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
